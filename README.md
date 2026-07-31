@@ -44,3 +44,17 @@ I am building real-world projects to develop expertise in:
 
 ## Status
 🟢 Project Started
+---
+## Progress Update
+
+### ✅ Completed
+- Uploaded raw HR Employee Attrition dataset
+- Cleaned the dataset in Microsoft Excel
+- Prepared the dataset for analysis
+
+### 🔄 Next Steps
+- Exploratory Data Analysis (EDA)
+- SQL Analysis
+- Power BI Dashboard
+- Business Insights
+- AI/ML Model
