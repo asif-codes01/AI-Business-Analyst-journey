@@ -58,3 +58,22 @@ I am building real-world projects to develop expertise in:
 - Power BI Dashboard
 - Business Insights
 - AI/ML Model
+---
+
+## 📅 Project Journal – November 1, 2026
+
+### Day 1 – Project Resumption
+
+**Today's progress:**
+- Reviewed my existing AI Business Analyst GitHub repository.
+- Revisited the HR Employee Attrition project.
+- Reviewed the existing dataset and project objectives.
+- Started reorganizing my learning and project development approach.
+
+**Next focus:**
+- Understand the existing dataset.
+- Refresh Excel fundamentals.
+- Resume exploratory data analysis.
+- Continue building practical analytics skills.
+
+*One step at a time. Consistency over perfection.* 🚀
